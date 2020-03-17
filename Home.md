@@ -23,9 +23,11 @@ c.Report the triplets
 ## Implementation
 ### 1. Add classes
 ![](https://github.com/saxena-anshit/ICP7/blob/master/Screenshots/1.JPG)
-### 2.
+### 2. Add Object Properties
 ![](https://github.com/saxena-anshit/ICP7/blob/master/Screenshots/2.JPG)
+### 3. Add Data Properties
 ![](https://github.com/saxena-anshit/ICP7/blob/master/Screenshots/3.JPG)
+### 4. Add Individuals by Class
 ![](https://github.com/saxena-anshit/ICP7/blob/master/Screenshots/4.JPG)
 ![](https://github.com/saxena-anshit/ICP7/blob/master/Screenshots/5.JPG)
 ![](https://github.com/saxena-anshit/ICP7/blob/master/Screenshots/6.JPG)
